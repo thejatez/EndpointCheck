@@ -1,3 +1,5 @@
-EndpointCheck
+# EndpointCheck
 
-A Python tool to validate REST API endpoints automatically. Instead of manually testing each endpoint, you give it a list of APIs and it checks all of them, tracks response time, and generates a pass/fail report
+An API Health & Uptime Monitoring Service built with FastAPI, Pydantic, SQLAlchemy ORM, and SQLite.
+
+EndpointCheck allows you to register endpoints, trigger real-time health checks, measure response latency in milliseconds, store historical check logs in a lightweight SQLite database, and view monitoring summaries and pass rates.
